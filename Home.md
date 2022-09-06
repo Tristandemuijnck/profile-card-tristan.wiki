@@ -10,12 +10,12 @@ De volgende image betreft een breakdown schets met CSS pseudo-code van mijn visi
 
 In deze schets maak ik gebruik van meerdere soorten CSS selectoren en properties.
 
-Zo maak ik gebruik van de div selector en de p selector.
+Zo maak ik gebruik van de `<div>` selector en de `<p>` selector.
 
-De div selector gebruik ik voor het maken van een container. In deze container kan ik de rest van de elementen plaatsen. Door het gebruik van een div kan ik alle elementen die zich in de div container bevinden snel verplaatsen of aanpassen met behulp van CSS.
-De aangegeven div bevat de inhoud van een van de vier kanten van het kruis.
+De `<div>` selector gebruik ik voor het maken van een container. In deze container kan ik de rest van de elementen plaatsen. Door het gebruik van een `<div>` kan ik alle elementen die zich in de `<div>` container bevinden snel verplaatsen of aanpassen met behulp van CSS.
+De aangegeven `<div>` bevat de inhoud van een van de vier kanten van het kruis.
 
-De p selector gebruik ik voor het maken van een paragraaf. In deze paragraaf kan ik tekst neerzetten. Zo gebruik ik de aangegeven p voor het maken van een paragraaf voor de info over mij.
+De `<p>` selector gebruik ik voor het maken van een paragraaf. In deze paragraaf kan ik tekst neerzetten. Zo gebruik ik de aangegeven `<p>` voor het maken van een paragraaf voor de info over mij.
 
 Ook maak ik gebruik van een aantal properties. 
 Denk bijvoorbeeld aan: 
