@@ -19,6 +19,6 @@ De `<p>` selector gebruik ik voor het maken van een paragraaf. In deze paragraaf
 
 Ook maak ik gebruik van een aantal properties. 
 Denk bijvoorbeeld aan: 
-De width property die voor de breedte van een element zorgt.
-De background property die er voor kan zorgen dat er een image, een simpele kleur of gradient als achtergrond verschijnt.
-De font-family property, waarmee je het lettertype van tekst kan bepalen.
+* De width property die voor de breedte van een element zorgt.
+* De background property die er voor kan zorgen dat er een image, een simpele kleur of gradient als achtergrond verschijnt.
+* De font-family property, waarmee je het lettertype van tekst kan bepalen.
