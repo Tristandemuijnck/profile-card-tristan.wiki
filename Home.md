@@ -67,12 +67,14 @@ De volgende image bevat een schets van de laatste versie van de website.
 
 Tijdens de realisatie fase begon ik met het opzetten van een goede filestructuur en het instellen van mijn code editor (VS Code). Daarnaast heb ik alle github zaken geregeld. Denk hierbij aan forken, repository page instellen en testen of de code editor goed is gelinkt door middel van commits te pushen.
 
-Ik ben begonnen met een compleet leeg html document i.p.v. gebruik te maken van de aangeleverde template. Hier ben ik begonnen met het maken van een aantal `<div` elementen en heb ik een aantal CSS properties toegevoegd aan de verschillende `<div>` elementen. Daarna ben ik begonnen met het maken van een kruis en het centreren van dit kruis met behulp van `flexbox`. Vervolgens ben ik begonnen met het toevoegen van CSS voor een on hover event. Dit houdt in dat zodra er over een kruis wordt gehovered dat de achtergrond kleur veranderd en dat het kruis van kleur veranderd. Ten slotte ben ik begonnen met JavaScript om ervoor te zorgen dat zodra er geklikt wordt op een kruis, het kruis 180 graden draait en info laat zien en van kleur veranderd.
+Ik ben begonnen met een compleet leeg html document i.p.v. gebruik te maken van de aangeleverde template. Hier ben ik begonnen met het maken van een aantal `<div` elementen en heb ik een aantal CSS properties toegevoegd aan de verschillende `<div>` elementen. Daarna ben ik begonnen met het maken van een kruis en het centreren van dit kruis met behulp van `flexbox`. Vervolgens ben ik begonnen met het toevoegen van CSS voor een on hover event. Dit houdt in dat zodra er over een kruis wordt gehovered, de achtergrond kleur veranderd en dat het kruis van kleur veranderd. Ten slotte ben ik begonnen met JavaScript om ervoor te zorgen dat zodra er geklikt wordt op een kruis, het kruis 180 graden draait en info laat zien en van kleur veranderd.
 
 ## Integreren
 
 De integratie van dit project doe ik via GitHub. Dit doe ik door middel van het gebruik van commits om wijzigingen toe te passen aan eerdere versies. Daarna push ik de commits naar GitHub zodat de wijzigingen daar doorgevoerd kunnen worden. Vervolgens host GitHub een page voor dit project, waardoor het project meteen online te vinden is via een link.
 
+https://tristan.student.fdnd.nl/
+
 ## Testen
 
-Het testen van de website gebeurde zowel tijdens het realiseren als na het realiseren. Zo heb ik Siem gevraagd of hij mijn site kan openen op zijn laptop om te kijken of deze hier ook goed werkt. Hierdoor ben ik erachter gekomen dat er nog enkele fouten zitten in de responsiveness van de site. Dit kan ik zo verbeteren tijdens de realisatie fase.
+Het testen van de website gebeurde zowel tijdens het realiseren als na het realiseren. Zo heb ik een klasgenoot (Siem) gevraagd of hij mijn site kan openen op zijn laptop om te kijken of deze hier ook goed werkt. Hierdoor ben ik erachter gekomen dat er nog enkele fouten zitten in de responsiveness van de site. Dit kan ik zo verbeteren tijdens de realisatie fase.
