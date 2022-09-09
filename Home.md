@@ -1,4 +1,7 @@
-Welkom bij mijn wiki!
+# Wiki visitekaartje Tristan
+
+## Intro
+Deze wiki bevat info over 
 
 De volgende image betreft een breakdown schets met CSS pseudo-code van mijn visitekaartje.
 
