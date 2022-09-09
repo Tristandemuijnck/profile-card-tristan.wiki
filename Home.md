@@ -1,15 +1,18 @@
 # Wiki visitekaartje Tristan
 
 ## Intro
-Deze wiki bevat info over 
+Deze wiki bevat info over het werkproces van het visitekaartje project.
 
-De volgende image betreft een breakdown schets met CSS pseudo-code van mijn visitekaartje.
+## Analyseren
+Voor het project visitekaartje is het de bedoeling dat er een visitekaartje wordt gemaakt met HTML, CSS en waar mogelijk JavaScript. In dit project is het aan mij de taak om mijzelf voor te stellen door middel van een website. Ik verwacht dit project goed af te kunnen afronden door mijn eerdere ervaring met HTML, CSS en JavaScript.
+
+## Ontwerpen
+Voor het ontwerpen had ik al een idee wat ik wilde doen wat betreft de website. Ik ben geboren in Amsterdam en het leek mij leuk om dit te verwerken in mijn visitekaartje. Dit heb ik gedaan door middel van het gebruiken van de drie kruizen van Amsterdam als homepage. Daarnaast wilde ik verdere info laten verschijnen door het klikken op een kruis.
+
+### Schets 1
+De volgende image betreft een breakdown schets van de eerste versie van de website met CSS pseudo-code van mijn visitekaartje.
 
 ![WhatsApp Image 2022-09-06 at 12 50 38](https://user-images.githubusercontent.com/43402897/188665213-9d7c833f-1ed7-4c84-a988-809a970857e7.jpeg)
-
-
-***
-
 
 In deze schets maak ik gebruik van meerdere soorten CSS selectoren en properties.
 
@@ -27,8 +30,10 @@ Denk bijvoorbeeld aan:
 * De background property die er voor kan zorgen dat er een image, een simpele kleur of gradient als achtergrond verschijnt.
 * De font-family property, waarmee je het lettertype van tekst kan bepalen.
 
-
 ***
+### Schets 2
+
+De volgende image bevat 8 verschillende uitwerken van dezelfde website. Hier heb ik gelet op het toepassen van de juist technieken om hierarchie te creëren.
 
 ![Adobe Scan 07 sep  2022_1](https://user-images.githubusercontent.com/43402897/189118514-a70a91ce-c004-4426-9594-c4a8757dd5e8.jpg)
 
@@ -52,6 +57,22 @@ Schets 8. Hier is het belangrijkste element de naam in het midden. Deze wordt gr
 
 
 ***
+### Schets 3
+
+De volgende image bevat een schets van de laatste versie van de website.
 
 ![Visitekaartje 2 0_1](https://user-images.githubusercontent.com/43402897/189119365-e6e9fa80-3961-4ae4-b6e8-24634ed93ff6.jpg)
 
+## Realiseren
+
+Tijdens de realisatie fase begon ik met het opzetten van een goede filestructuur en het instellen van mijn code editor (VS Code). Daarnaast heb ik alle github zaken geregeld. Denk hierbij aan forken, repository page instellen en testen of de code editor goed is gelinkt door middel van commits te pushen.
+
+Ik ben begonnen met een compleet leeg html document i.p.v. gebruik te maken van de aangeleverde template. Hier ben ik begonnen met het maken van een aantal `<div` elementen en heb ik een aantal CSS properties toegevoegd aan de verschillende `<div>` elementen. Daarna ben ik begonnen met het maken van een kruis en het centreren van dit kruis met behulp van `flexbox`. Vervolgens ben ik begonnen met het toevoegen van CSS voor een on hover event. Dit houdt in dat zodra er over een kruis wordt gehovered dat de achtergrond kleur veranderd en dat het kruis van kleur veranderd. Ten slotte ben ik begonnen met JavaScript om ervoor te zorgen dat zodra er geklikt wordt op een kruis, het kruis 180 graden draait en info laat zien en van kleur veranderd.
+
+## Integreren
+
+De integratie van dit project doe ik via GitHub. Dit doe ik door middel van het gebruik van commits om wijzigingen toe te passen aan eerdere versies. Daarna push ik de commits naar GitHub zodat de wijzigingen daar doorgevoerd kunnen worden. Vervolgens host GitHub een page voor dit project, waardoor het project meteen online te vinden is via een link.
+
+## Testen
+
+Het testen van de website gebeurde zowel tijdens het realiseren als na het realiseren. Zo heb ik Siem gevraagd of hij mijn site kan openen op zijn laptop om te kijken of deze hier ook goed werkt. Hierdoor ben ik erachter gekomen dat er nog enkele fouten zitten in de responsiveness van de site. Dit kan ik zo verbeteren tijdens de realisatie fase.
