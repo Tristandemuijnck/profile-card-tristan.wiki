@@ -7,7 +7,7 @@ Deze wiki bevat info over het werkproces van het visitekaartje project.
 Voor het project visitekaartje is het de bedoeling dat er een visitekaartje wordt gemaakt met HTML, CSS en waar mogelijk JavaScript. In dit project is het aan mij de taak om mijzelf voor te stellen door middel van een website. Ik verwacht dit project goed af te kunnen afronden door mijn eerdere ervaring met HTML, CSS en JavaScript.
 
 ## Ontwerpen
-Voor het ontwerpen had ik al een idee wat ik wilde doen wat betreft de website. Ik ben geboren in Amsterdam en het leek mij leuk om dit te verwerken in mijn visitekaartje. Dit heb ik gedaan door middel van het gebruiken van de drie kruizen van Amsterdam als homepage. Daarnaast wilde ik verdere info laten verschijnen door het klikken op een kruis.
+Voor het ontwerpen had ik al een idee wat ik wilde doen wat betreft de website. Ik ben geboren in Amsterdam en het leek mij leuk om dit te verwerken in mijn visitekaartje. Dit heb ik gedaan door middel van het gebruiken van de drie kruizen van Amsterdam als homepage. 
 
 ### Schets 1
 De volgende image betreft een breakdown schets van de eerste versie van de website met CSS pseudo-code van mijn visitekaartje.
@@ -33,7 +33,7 @@ Denk bijvoorbeeld aan:
 ***
 ### Schets 2
 
-De volgende image bevat 8 verschillende uitwerken van dezelfde website. Hier heb ik gelet op het toepassen van de juist technieken om hierarchie te creëren.
+De volgende image bevat 8 verschillende uitwerken van dezelfde website. Hier heb ik gelet op het toepassen van de juist technieken om hiërarchie te creëren.
 
 ![Adobe Scan 07 sep  2022_1](https://user-images.githubusercontent.com/43402897/189118514-a70a91ce-c004-4426-9594-c4a8757dd5e8.jpg)
 
@@ -59,9 +59,14 @@ Schets 8. Hier is het belangrijkste element de naam in het midden. Deze wordt gr
 ***
 ### Schets 3
 
-De volgende image bevat een schets van de laatste versie van de website.
+De volgende image bevat een schets van de eerste versie van de website.
 
-![Visitekaartje 2 0_1](https://user-images.githubusercontent.com/43402897/189119365-e6e9fa80-3961-4ae4-b6e8-24634ed93ff6.jpg)
+![Visitekaartje 2 0_1](https://user-images.githubusercontent.com/43402897/189119365-e6e9fa80-3961-4ae4-b6e8-24634ed93ff6.jpg | width=33%)
+
+### Schets 4
+
+De volgende image bevat een schets van de tweede versie van de website.
+
 
 ## Realiseren
 
