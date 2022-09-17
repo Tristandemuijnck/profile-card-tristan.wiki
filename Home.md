@@ -12,7 +12,7 @@ Voor het ontwerpen had ik al een idee wat ik wilde doen wat betreft de website. 
 ### Schets 1
 De volgende image betreft een breakdown schets van de eerste versie van de website met CSS pseudo-code van mijn visitekaartje.
 
-![WhatsApp Image 2022-09-06 at 12 50 38](https://user-images.githubusercontent.com/43402897/188665213-9d7c833f-1ed7-4c84-a988-809a970857e7.jpeg)
+<img src="https://user-images.githubusercontent.com/43402897/188665213-9d7c833f-1ed7-4c84-a988-809a970857e7.jpeg" width="300">
 
 In deze schets maak ik gebruik van meerdere soorten CSS selectoren en properties.
 
@@ -35,7 +35,7 @@ Denk bijvoorbeeld aan:
 
 De volgende image bevat 8 verschillende uitwerken van dezelfde website. Hier heb ik gelet op het toepassen van de juist technieken om hiërarchie te creëren.
 
-![Adobe Scan 07 sep  2022_1](https://user-images.githubusercontent.com/43402897/189118514-a70a91ce-c004-4426-9594-c4a8757dd5e8.jpg)
+<img src="https://user-images.githubusercontent.com/43402897/189118514-a70a91ce-c004-4426-9594-c4a8757dd5e8.jpg" width="300">
 
 Uitleg hierarchie:
 
