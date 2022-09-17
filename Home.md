@@ -65,12 +65,16 @@ De volgende image bevat een schets van de eerste versie van de website.
 
 ### Schets 4
 
-De volgende images bevatten een schets/breakdownschets van de tweede versie van de website. Hier is het beginscherm te zien.
+De volgende images bevatten een schets/breakdownschets van de tweede versie van de website. Hier is zijn de 3 verschillende schermen te zien.
 
 <img src="https://user-images.githubusercontent.com/43402897/190875834-f8f41969-f836-4d94-816e-e957bfd20b82.png" width="500">
-
 <img src="https://user-images.githubusercontent.com/43402897/190875858-45a64ad4-72ec-4fb1-9ada-90fce3ad754e.png" width="500">
 
+<img src="https://user-images.githubusercontent.com/43402897/190875967-e057549b-8e3a-4249-b086-2b0f3c10070c.png" width="500">
+<img src="https://user-images.githubusercontent.com/43402897/190875975-e81ab088-a9d5-4a53-8fa3-330dab3d04de.png" width="500">
+
+<img src="https://user-images.githubusercontent.com/43402897/190875982-cc9cb223-6452-4b84-9881-a2d75c354f27.png" width="500">
+<img src="https://user-images.githubusercontent.com/43402897/190875995-326a1920-5507-48ba-b4c8-54db048ac91e.png" width="500">
 
 ## Realiseren
 
