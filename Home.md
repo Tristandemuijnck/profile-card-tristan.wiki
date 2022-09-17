@@ -65,7 +65,11 @@ De volgende image bevat een schets van de eerste versie van de website.
 
 ### Schets 4
 
-De volgende image bevat een schets van de tweede versie van de website.
+De volgende images bevatten een schets/breakdownschets van de tweede versie van de website. Hier is het beginscherm te zien.
+
+<img src="https://user-images.githubusercontent.com/43402897/190875834-f8f41969-f836-4d94-816e-e957bfd20b82.png" width="300">
+
+<img src="https://user-images.githubusercontent.com/43402897/190875858-45a64ad4-72ec-4fb1-9ada-90fce3ad754e.png" width="300">
 
 
 ## Realiseren
