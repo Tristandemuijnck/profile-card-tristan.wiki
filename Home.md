@@ -61,7 +61,7 @@ Schets 8. Hier is het belangrijkste element de naam in het midden. Deze wordt gr
 
 De volgende image bevat een schets van de eerste versie van de website.
 
-!<img src="https://user-images.githubusercontent.com/43402897/189119365-e6e9fa80-3961-4ae4-b6e8-24634ed93ff6.jpg" width="200">
+<img src="https://user-images.githubusercontent.com/43402897/189119365-e6e9fa80-3961-4ae4-b6e8-24634ed93ff6.jpg" width="300">
 
 ### Schets 4
 
